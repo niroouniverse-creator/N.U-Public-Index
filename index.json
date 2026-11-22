@@ -200,7 +200,7 @@
     {
       "title": "The Rise of the Shadow",
       "url": "https://medium.com/@The.World.of.Xbinshun.TWoXbi/the-rise-of-the-shadow-2b8f189330b2",
-      "review_status": "IDENTIFIED_DEEPER_REVIEW_PENDING"
+      "review_status": "PARTIALLY_REVIEWED — HUMAN-ASSISTED IDENTITY/STRUCTURE/NARRATIVE-ARC REVIEW PASS_WITH_LIMITATIONS; TOC, POV, ATTRIBUTION, CANON, RIGHTS AND MACHINE VALIDATION PENDING"
     },
     {
       "title": "DARK APPLE — Shangri-La Frontier MMO_RPG",
@@ -351,6 +351,11 @@
       "title": "N.U DISCOVERY ATLAS — An Atlas for Discovering the World of Niroo",
       "url": "https://medium.com/@The.World.of.Niroo.TWoN.N.C/n-u-discovery-atlas-dd1889d48b52",
       "review_status": "PARTIALLY_REVIEWED"
+    },
+    {
+      "title": "Parsi Land Niroo Universe",
+      "url": "https://medium.com/@Mobina_Pour_Moradi/parsi-land-niroo-universe-696039feec32",
+      "review_status": "TEAM_APPROVED_FOR_NETWORK_INCLUSION — SHORT CREATOR NOTE; SOURCE IDENTITY/DATE/SCOPE PARTIALLY REVIEWED; NO CANON CLAIM"
     }
   ],
   "public_reference_board": "https://github.com/niroouniverse-creator/NU-PUBLIC-BULLETINS/blob/main/boards/nu-public-references.md",
