@@ -112,4 +112,4 @@ Ten already-published Catrinland works linked from the connected [Niroo Univere_
 
 ## Connected creator note indexed — 2026-11-22
 
-- [Parsi Land Niroo Universe](https://medium.com/@Mobina_Pour_Moradi/parsi-land-niroo-universe-696039feec32) — short public creator/community note dated 2026-09-19; source identity, byline and visible scope checked; team-approved for network inclusion; no Canon or rights claim. The personal “M&M” narrative on the same connected profile is preserved as private metadata-only quarantine and is intentionally not mirrored or indexed.
+- [Parsi Land Niroo Universe](https://medium.com/@Mobina_Pour_Moradi/parsi-land-niroo-universe-696039feec32) — short public creator/community note dated 2026-09-19; source identity, byline and visible scope checked; team-approved for network inclusion; no Canon or rights claim.
