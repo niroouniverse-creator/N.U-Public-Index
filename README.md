@@ -108,3 +108,8 @@ Ten already-published Catrinland works linked from the connected [Niroo Univere_
 ## Reference-review update — 2026-11-15
 
 - [From the Multiverse to the Atom: Where Earth and Humanity Stand in the Map of Reality](https://medium.com/@The.World.of.Niroo.TWoN.N.C/multiverse-57cb2a079caa) — already-published connected N.U article; public index status PARTIALLY_REVIEWED. A limited reference check found a Read & Le Bihan DOI mismatch; correction at the original source is pending. See [ANN-2026-0009](https://github.com/niroouniverse-creator/NU-PUBLIC-BULLETINS/blob/main/boards/announcements.md) and the [verified bibliographic DOI](https://doi.org/10.1007/s11229-021-03137-0). This notice is not a scientific peer-review or machine-validator result.
+
+
+## Connected creator note indexed — 2026-11-22
+
+- [Parsi Land Niroo Universe](https://medium.com/@Mobina_Pour_Moradi/parsi-land-niroo-universe-696039feec32) — short public creator/community note dated 2026-09-19; source identity, byline and visible scope checked; team-approved for network inclusion; no Canon or rights claim. The personal “M&M” narrative on the same connected profile is preserved as private metadata-only quarantine and is intentionally not mirrored or indexed.
