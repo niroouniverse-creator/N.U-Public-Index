@@ -17,6 +17,9 @@
 - [N.U Independent Stories](https://github.com/niroouniverse-creator/NU-PUBLIC-BULLETINS/blob/main/boards/independent-stories.md)
 - [Public Team Chart](https://github.com/niroouniverse-creator/NU-PUBLIC-BULLETINS/blob/main/banners/public-team-chart.md)
 
+## Featured foundational introduction
+- [N.U — Niroo Universe](https://medium.com/@The.World.of.Niroo.TWoN.N.C/n-u-bea66efc81e0) — original public N.U introduction, published 2026-10-23; PARTIALLY_REVIEWED. See the [dedicated featured notice](https://github.com/niroouniverse-creator/NU-PUBLIC-BULLETINS/blob/main/banners/featured-nu-introduction.md) and [Media Publications record](https://github.com/niroouniverse-creator/NU-PUBLIC-BULLETINS/blob/main/boards/media-publications.md).
+
 ## Latest public discovery updates
 - [N.U DISCOVERY ATLAS — An Atlas for Discovering the World of Niroo](https://medium.com/@The.World.of.Niroo.TWoN.N.C/n-u-discovery-atlas-dd1889d48b52) — full article page retrieved 2026-11-20; human-assisted structure/navigation review PASS_WITH_LIMITATIONS; all seven linked destinations opened; exact date, cover-image rights and machine validation remain unverified; see [ANN-2026-0012](https://github.com/niroouniverse-creator/NU-PUBLIC-BULLETINS/blob/main/boards/announcements.md).
 - [Latest Public N.U Works & Creator Resources](https://github.com/niroouniverse-creator/NU-PUBLIC-BULLETINS/blob/main/banners/featured-latest-publications-2026-11.md)
