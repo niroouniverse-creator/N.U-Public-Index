@@ -116,3 +116,5 @@ Ten already-published Catrinland works linked from the connected [Niroo Univere_
 ## Connected creator note indexed — 2026-11-22
 
 - [Parsi Land Niroo Universe](https://medium.com/@Mobina_Pour_Moradi/parsi-land-niroo-universe-696039feec32) — short public creator/community note dated 2026-09-19; source identity, byline and visible scope checked; team-approved for network inclusion; no Canon or rights claim.
+
+- [S.S 1 C *** — STREET STARS: Childhood Origins](https://medium.com/@The.World.of.Xbinshun.TWoXbi/s-s-1-c-street-stars-421fba9bd9aa) — owner-confirmed human/team-approved standard N.U publication; recommended as a sample for discovering N.U narrative standards. Detailed analysis: [NARR-2026-0007](https://github.com/niroouniverse-creator/NU-NARRATIVE-INTELLIGENCE/blob/main/analyses/2026/NARR-2026-0007-ss-1-c-street-stars-standard-reference.md).
